@@ -1,0 +1,52 @@
+.pump-sales {
+  padding: 1rem 0;
+}
+
+.sales-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.sales-header h3 {
+  margin: 0;
+}
+
+.sales-filters {
+  display: flex;
+  gap: 1rem;
+}
+
+.sales-filters input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.sales-summary {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-item label {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.summary-item span {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+}
+

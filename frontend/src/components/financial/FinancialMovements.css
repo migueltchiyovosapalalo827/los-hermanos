@@ -1,0 +1,44 @@
+.financial-movements {
+  padding: 1rem 0;
+}
+
+.movements-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.movements-header h3 {
+  margin: 0;
+}
+
+.movements-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.movements-filters input,
+.movements-filters select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.amount-income {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.amount-expense {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
